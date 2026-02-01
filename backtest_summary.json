@@ -1,0 +1,33 @@
+{
+  "backtest_date": "2026-01-31T16:25:06.521523",
+  "data_source": {
+    "trades_file": "weather_market_analysis_sample.csv",
+    "markets_file": "filtered_weather_markets_sample.csv",
+    "total_markets": 300,
+    "total_trades": 407848
+  },
+  "plan1_metrics": {
+    "total_trades": 7,
+    "winning_trades": 7,
+    "win_rate": 100.0,
+    "total_profit": 1.8200425225376566,
+    "avg_profit": 0.26000607464823666,
+    "avg_roi": 43.71039278202282,
+    "sharpe_ratio": 17.151520950251943,
+    "max_drawdown": 0.0,
+    "best_trade": 0.5,
+    "worst_trade": 0.029240626078774645
+  },
+  "plan2_metrics": {
+    "total_trades": 20,
+    "winning_trades": 4,
+    "win_rate": 20.0,
+    "total_profit": -5.75750290349739,
+    "avg_profit": -0.2878751451748695,
+    "avg_roi": -62.772578305484686,
+    "sharpe_ratio": -12.827763755429533,
+    "max_drawdown": 88423.71810346642,
+    "best_trade": 0.5661459053608543,
+    "worst_trade": -0.6251923488862527
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "scan_time": "2026-02-01T23:42:40.601338",
+  "total_opportunities": 585,
+  "by_threshold": {
+    "ultra_conservative": 117,
+    "conservative": 117,
+    "balanced": 117,
+    "standard": 117,
+    "aggressive": 117
+  },
+  "total_profit_potential": 175.5,
+  "avg_roi": 42.857142857142875,
+  "top_5": [
+    {
+      "market_id": 521607,
+      "question": "Ukraine agrees to Trump mineral deal before April?",
+      "profit_potential": 0.30000000000000004,
+      "roi_percent": 42.85714285714287
+    },
+    {
+      "market_id": 521603,
+      "question": "Will Ukraine win Eurovision 2025?",
+      "profit_potential": 0.30000000000000004,
+      "roi_percent": 42.85714285714287
+    },
+    {
+      "market_id": 519628,
+      "question": "Russia x Ukraine ceasefire before July?",
+      "profit_potential": 0.30000000000000004,
+      "roi_percent": 42.85714285714287
+    },
+    {
+      "market_id": 521103,
+      "question": "NATO/EU troops fighting in Ukraine in 2025?",
+      "profit_potential": 0.30000000000000004,
+      "roi_percent": 42.85714285714287
+    },
+    {
+      "market_id": 519152,
+      "question": "Hurricanes vs. Blackhawks",
+      "profit_potential": 0.30000000000000004,
+      "roi_percent": 42.85714285714287
+    }
+  ]
+}

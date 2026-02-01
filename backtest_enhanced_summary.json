@@ -1,0 +1,32 @@
+{
+  "timestamp": "2026-01-31T17:36:44.862171",
+  "metrics": {
+    "plan1_optimized": {
+      "total_trades": 117,
+      "winning_trades": 114,
+      "win_rate": 97.43589743589743,
+      "total_profit": 11.497398630275555,
+      "avg_profit": 0.09826836436132953,
+      "avg_roi": 11.339356617969306,
+      "sharpe_ratio": 25.424596719843915,
+      "best_trade": 0.19977418621849674,
+      "worst_trade": -0.006794842289458591
+    },
+    "plan2_enhanced": {
+      "total_trades": 1,
+      "winning_trades": 1,
+      "win_rate": 100.0,
+      "total_profit": 0.4565036178421803,
+      "avg_profit": 0.4565036178421803,
+      "avg_roi": 83.99386506120688,
+      "sharpe_ratio": 0,
+      "avg_confidence": 85.0,
+      "best_trade": 0.4565036178421803,
+      "worst_trade": 0.4565036178421803
+    }
+  },
+  "comparison": {
+    "plan1_improvement": "+1571% opportunities",
+    "plan2_improvement": "Win rate: 20% -> 100%"
+  }
+}

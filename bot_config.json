@@ -1,0 +1,30 @@
+{
+  "strategy": {
+    "thresholds": {
+      "ultra": 0.95,
+      "conservative": 0.98,
+      "balanced": 1.00,
+      "standard": 1.01,
+      "aggressive": 1.03
+    },
+    "min_volume": 5000,
+    "active_threshold": "conservative"
+  },
+  "risk": {
+    "max_position_size": 5.0,
+    "max_daily_trades": 10,
+    "max_slippage": 0.02,
+    "require_manual_approval": true
+  },
+  "telegram": {
+    "notify_opportunities": true,
+    "notify_trades": true,
+    "notify_errors": true
+  },
+  "scan_interval": 3000,
+  "markets": {
+    "data_file": "filtered_weather_markets_sample.csv",
+    "trades_file": "weather_market_analysis_sample.csv",
+    "refresh_interval": 3600
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "scan_time": "2026-01-31T17:49:05.664533",
+  "total_opportunities": 698,
+  "by_threshold": {
+    "aggressive": 154,
+    "balanced": 141,
+    "conservative": 135,
+    "standard": 146,
+    "ultra": 122
+  },
+  "total_potential_profit": 113.08357771794056,
+  "avg_roi": 20.521507490084982,
+  "top_5_markets": [
+    518410,
+    518410,
+    518410,
+    518410,
+    518410
+  ]
+}
